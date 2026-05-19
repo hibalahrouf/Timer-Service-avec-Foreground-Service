@@ -140,9 +140,7 @@ Dans le fichier `AndroidManifest.xml` :
 
 # Démonstration vidéo
 
-## Lien de démonstration
-
-[Ajouter ici le lien de la vidéo]
+https://github.com/user-attachments/assets/486f89ba-9cb2-45eb-8a73-ef9c5b3c1f06
 
 ---
 
